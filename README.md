@@ -66,7 +66,7 @@ docker-data-pipeline
 Clone the repository:
 
 ```
-git clone https://github.com/Kenantkurt/docker-data-pipeline.git
+git clone https://github.com/ayushrathi250/docker-data-pipeline
 cd docker-data-pipeline
 ```
 
